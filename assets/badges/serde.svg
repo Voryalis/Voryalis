@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="21" viewBox="0 0 80 21" role="img" aria-label="serde">
+  <title>serde</title>
+  <rect width="80" height="21" rx="3" fill="#963448"/>
+  <g fill="#ffffff">
+    <g transform="translate(15.5 3.5) scale(.583333)"><path d="M8 3H6Q4 3 4 5v4Q4 12 1 12 4 12 4 15v4Q4 21 6 21H8M16 3h2Q20 3 20 5v4Q20 12 23 12 20 12 20 15v4Q20 21 18 21H16M9 10l2-2 2 2-2 2zM11 16l2-2 2 2-2 2z" stroke="white" fill="none" stroke-width="2" stroke-linejoin="round"/></g>
+    <text x="33.5" y="14.3" font-family="Verdana, DejaVu Sans, sans-serif" font-size="11" textLength="31" lengthAdjust="spacingAndGlyphs">serde</text>
+  </g>
+</svg>

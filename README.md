@@ -7,22 +7,20 @@
 </p>
 
 <p align="center">
-  <a href="https://www.java.com/"><img alt="java" src="https://img.shields.io/badge/java-ED8B00?style=flat&amp;logo=openjdk&amp;logoColor=white"></a>
-  <a href="https://www.python.org/"><img alt="python" src="https://img.shields.io/badge/python-3776AB?style=flat&amp;logo=python&amp;logoColor=white"></a>
-  <a href="https://www.gnu.org/software/bash/"><img alt="bash" src="https://img.shields.io/badge/bash-4EAA25?style=flat&amp;logo=gnubash&amp;logoColor=white"></a>
-  <a href="https://react.dev/"><img alt="react" src="https://img.shields.io/badge/react-61DAFB?style=flat&amp;logo=react&amp;logoColor=black"></a>
-  <a href="https://tauri.app/"><img alt="tauri" src="https://img.shields.io/badge/tauri-24C8D8?style=flat&amp;logo=tauri&amp;logoColor=black"></a>
+  <a href="https://www.rust-lang.org/"><picture><source media="(max-width: 420px)" srcset="assets/badges/rust.svg 1.25x"><img alt="rust" src="assets/badges/rust.svg"></picture></a> <a href="https://www.java.com/"><picture><source media="(max-width: 420px)" srcset="assets/badges/java.svg 1.25x"><img alt="java" src="assets/badges/java.svg"></picture></a>
+  <a href="https://www.python.org/"><picture><source media="(max-width: 420px)" srcset="assets/badges/python.svg 1.25x"><img alt="python" src="assets/badges/python.svg"></picture></a> <a href="https://www.gnu.org/software/bash/"><picture><source media="(max-width: 420px)" srcset="assets/badges/bash.svg 1.25x"><img alt="bash" src="assets/badges/bash.svg"></picture></a>
   <br>
-  <a href="https://www.typescriptlang.org/"><img alt="typescript" src="https://img.shields.io/badge/typescript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white"></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img alt="javascript" src="https://img.shields.io/badge/javascript-F7DF1E?style=flat&amp;logo=javascript&amp;logoColor=black"></a>
-  <a href="https://modelcontextprotocol.io/"><img alt="mcp" src="https://img.shields.io/badge/mcp-6B4FBB?style=flat&amp;logo=modelcontextprotocol&amp;logoColor=white"></a>
-  <a href="https://firebase.google.com/"><img alt="firebase" src="https://img.shields.io/badge/firebase-DD2C00?style=flat&amp;logo=firebase&amp;logoColor=white"></a>
+  <a href="https://iced.rs/"><picture><source media="(max-width: 420px)" srcset="assets/badges/iced.svg 1.25x"><img alt="iced" src="assets/badges/iced.svg"></picture></a> <a href="https://tokio.rs/"><picture><source media="(max-width: 420px)" srcset="assets/badges/tokio.svg 1.25x"><img alt="tokio" src="assets/badges/tokio.svg"></picture></a>
+  <a href="https://serde.rs/"><picture><source media="(max-width: 420px)" srcset="assets/badges/serde.svg 1.25x"><img alt="serde" src="assets/badges/serde.svg"></picture></a> <a href="https://doc.rust-lang.org/cargo/"><picture><source media="(max-width: 420px)" srcset="assets/badges/cargo.svg 1.25x"><img alt="cargo" src="assets/badges/cargo.svg"></picture></a>
   <br>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img alt="html5" src="https://img.shields.io/badge/html5-E34F26?style=flat&amp;logo=html5&amp;logoColor=white"></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img alt="css" src="https://img.shields.io/badge/css-663399?style=flat&amp;logo=css3&amp;logoColor=white"></a>
-  <a href="https://www.zotero.org/"><img alt="zotero" src="https://img.shields.io/badge/zotero-CC2936?style=flat&amp;logo=zotero&amp;logoColor=white"></a>
-  <a href="https://www.kernel.org/"><img alt="linux" src="https://img.shields.io/badge/linux-FCC624?style=flat&amp;logo=linux&amp;logoColor=black"></a>
-  <a href="https://www.sqlite.org/"><img alt="sqlite" src="https://img.shields.io/badge/sqlite-003B57?style=flat&amp;logo=sqlite&amp;logoColor=white"></a>
+  <a href="https://www.typescriptlang.org/"><picture><source media="(max-width: 420px)" srcset="assets/badges/typescript.svg 1.25x"><img alt="typescript" src="assets/badges/typescript.svg"></picture></a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><picture><source media="(max-width: 420px)" srcset="assets/badges/javascript.svg 1.25x"><img alt="javascript" src="assets/badges/javascript.svg"></picture></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><picture><source media="(max-width: 420px)" srcset="assets/badges/html5.svg 1.25x"><img alt="html5" src="assets/badges/html5.svg"></picture></a> <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><picture><source media="(max-width: 420px)" srcset="assets/badges/css.svg 1.25x"><img alt="css" src="assets/badges/css.svg"></picture></a>
+  <br>
+  <a href="https://react.dev/"><picture><source media="(max-width: 420px)" srcset="assets/badges/react.svg 1.25x"><img alt="react" src="assets/badges/react.svg"></picture></a> <a href="https://tauri.app/"><picture><source media="(max-width: 420px)" srcset="assets/badges/tauri.svg 1.25x"><img alt="tauri" src="assets/badges/tauri.svg"></picture></a>
+  <a href="https://firebase.google.com/"><picture><source media="(max-width: 420px)" srcset="assets/badges/firebase.svg 1.25x"><img alt="firebase" src="assets/badges/firebase.svg"></picture></a> <a href="https://www.sqlite.org/"><picture><source media="(max-width: 420px)" srcset="assets/badges/sqlite.svg 1.25x"><img alt="sqlite" src="assets/badges/sqlite.svg"></picture></a>
+  <br>
+  <a href="https://www.kernel.org/"><picture><source media="(max-width: 420px)" srcset="assets/badges/linux.svg 1.25x"><img alt="linux" src="assets/badges/linux.svg"></picture></a> <a href="https://maven.apache.org/"><picture><source media="(max-width: 420px)" srcset="assets/badges/maven.svg 1.25x"><img alt="maven" src="assets/badges/maven.svg"></picture></a>
+  <a href="https://modelcontextprotocol.io/"><picture><source media="(max-width: 420px)" srcset="assets/badges/mcp.svg 1.25x"><img alt="mcp" src="assets/badges/mcp.svg"></picture></a> <a href="https://www.zotero.org/"><picture><source media="(max-width: 420px)" srcset="assets/badges/zotero.svg 1.25x"><img alt="zotero" src="assets/badges/zotero.svg"></picture></a>
 </p>
 
 <p align="center">

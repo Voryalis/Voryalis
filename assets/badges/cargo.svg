@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="21" viewBox="0 0 80 21" role="img" aria-label="cargo">
+  <title>cargo</title>
+  <rect width="80" height="21" rx="3" fill="#804629"/>
+  <g fill="#ffffff">
+    <g transform="translate(15.5 3.5) scale(.583333)"><path d="M12 2 22 7.5v9L12 22 2 16.5v-9ZM2 7.5 12 13l10-5.5M12 13v9M7 4.75l10 5.5v4" fill="none" stroke="white" stroke-width="1.85" stroke-linejoin="round"/></g>
+    <text x="33.5" y="14.3" font-family="Verdana, DejaVu Sans, sans-serif" font-size="11" textLength="31" lengthAdjust="spacingAndGlyphs">cargo</text>
+  </g>
+</svg>

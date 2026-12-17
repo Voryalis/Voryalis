@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="21" viewBox="0 0 80 21" role="img" aria-label="zotero">
+  <title>zotero</title>
+  <rect width="80" height="21" rx="3" fill="#CC2936"/>
+  <g fill="#ffffff">
+    <g transform="translate(13.5 3.5) scale(.583333)"><path d="M21.231 2.462 7.18 20.923h14.564V24H2.256v-2.462L16.308 3.076H2.975V0h18.256v2.462z"/></g>
+    <text x="31.5" y="14.3" font-family="Verdana, DejaVu Sans, sans-serif" font-size="11" textLength="35" lengthAdjust="spacingAndGlyphs">zotero</text>
+  </g>
+</svg>
