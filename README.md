@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/1oogabooga1/wuxin"><strong>waxing</strong></a> · <a href="https://github.com/1oogabooga1/wuxin/pull/1">mcp &amp; data engineering</a>
+  <a href="https://github.com/1oogabooga1/wuxin"><strong>wuxin</strong></a> · <a href="https://github.com/1oogabooga1/wuxin">mcp &amp; data engineering</a>
 </p>
 
 <p align="center">
