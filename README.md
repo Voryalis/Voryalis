@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/1oogabooga1/LAIB"><strong>laib</strong></a> · <a href="https://github.com/1oogabooga1/LAIB/pull/1">mcp &amp; data engineering</a>
+  <a href="https://github.com/1oogabooga1/wuxin"><strong>laib</strong></a> · <a href="https://github.com/1oogabooga1/wuxin/pull/1">mcp &amp; data engineering</a>
 </p>
 
 <p align="center">
