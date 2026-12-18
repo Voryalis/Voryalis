@@ -13,6 +13,9 @@
   <a href="https://iced.rs/"><picture><source media="(max-width: 420px)" srcset="assets/badges/iced.svg 1.25x"><img alt="iced" src="assets/badges/iced.svg"></picture></a> <a href="https://tokio.rs/"><picture><source media="(max-width: 420px)" srcset="assets/badges/tokio.svg 1.25x"><img alt="tokio" src="assets/badges/tokio.svg"></picture></a>
   <a href="https://serde.rs/"><picture><source media="(max-width: 420px)" srcset="assets/badges/serde.svg 1.25x"><img alt="serde" src="assets/badges/serde.svg"></picture></a> <a href="https://doc.rust-lang.org/cargo/"><picture><source media="(max-width: 420px)" srcset="assets/badges/cargo.svg 1.25x"><img alt="cargo" src="assets/badges/cargo.svg"></picture></a>
   <br>
+  <a href="https://spring.io/projects/spring-boot"><picture><source media="(max-width: 420px)" srcset="assets/badges/spring-boot.svg 1.25x"><img alt="spring boot" src="assets/badges/spring-boot.svg"></picture></a> <a href="https://spring.io/projects/spring-ai"><picture><source media="(max-width: 420px)" srcset="assets/badges/spring-ai.svg 1.25x"><img alt="spring ai" src="assets/badges/spring-ai.svg"></picture></a>
+  <a href="https://www.postgresql.org/"><picture><source media="(max-width: 420px)" srcset="assets/badges/postgresql.svg 1.25x"><img alt="postgresql" src="assets/badges/postgresql.svg"></picture></a> <a href="https://www.liquibase.com/"><picture><source media="(max-width: 420px)" srcset="assets/badges/liquibase.svg 1.25x"><img alt="liquibase" src="assets/badges/liquibase.svg"></picture></a>
+  <br>
   <a href="https://www.typescriptlang.org/"><picture><source media="(max-width: 420px)" srcset="assets/badges/typescript.svg 1.25x"><img alt="typescript" src="assets/badges/typescript.svg"></picture></a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><picture><source media="(max-width: 420px)" srcset="assets/badges/javascript.svg 1.25x"><img alt="javascript" src="assets/badges/javascript.svg"></picture></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><picture><source media="(max-width: 420px)" srcset="assets/badges/html5.svg 1.25x"><img alt="html5" src="assets/badges/html5.svg"></picture></a> <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><picture><source media="(max-width: 420px)" srcset="assets/badges/css.svg 1.25x"><img alt="css" src="assets/badges/css.svg"></picture></a>
   <br>
@@ -21,6 +24,10 @@
   <br>
   <a href="https://www.kernel.org/"><picture><source media="(max-width: 420px)" srcset="assets/badges/linux.svg 1.25x"><img alt="linux" src="assets/badges/linux.svg"></picture></a> <a href="https://maven.apache.org/"><picture><source media="(max-width: 420px)" srcset="assets/badges/maven.svg 1.25x"><img alt="maven" src="assets/badges/maven.svg"></picture></a>
   <a href="https://modelcontextprotocol.io/"><picture><source media="(max-width: 420px)" srcset="assets/badges/mcp.svg 1.25x"><img alt="mcp" src="assets/badges/mcp.svg"></picture></a> <a href="https://www.zotero.org/"><picture><source media="(max-width: 420px)" srcset="assets/badges/zotero.svg 1.25x"><img alt="zotero" src="assets/badges/zotero.svg"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/1oogabooga1/LAIB"><strong>laib</strong></a> · <a href="https://github.com/1oogabooga1/LAIB/pull/1">mcp &amp; data engineering</a>
 </p>
 
 <p align="center">
